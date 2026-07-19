@@ -1,0 +1,6 @@
+Restaurant Viranka — truth-pass (Vir · navy/steel/brass paleta; more + churrasco/roštilj)
+Live URL: https://artme-nx.github.io/viranka-restaurant-v3/
+Repo URL: https://github.com/artme-nx/viranka-restaurant-v3
+Account: artme-nx
+Objavljeno: 2026-07-19
+Napomena: ČIST kartica; broj 023 362 039 potvrđen (GBP). 9 vlasničkih fotki (GBP kategorije Ugođaj + Hrana i piće; identitet potvrđen brendiranim tanjurima/salvetama "Restaurant Viranka" + dosljedan interijer). Rating 4,5/1553 (Google; FAZA0 TA 3,8 zastarjela). Adresa B. Krnčevića 28, 23234 Vir; geo 44.3001785,15.0861175. Otvoreno do 00:00; otvaranje 12:00 inferirano. KORAK 0: web = viranka.eatbu.hr (eatbu šablona) = usporedni kut, NIJE mistarget. Premium viranka-vir-v3 (Next.js) NE dira se; v1/v2 stari demoi netaknuti.
